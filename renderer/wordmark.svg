@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 160" role="img" aria-label="fortexi browser">
+  <text
+    x="48"
+    y="88"
+    fill="#0B1220"
+    font-family="Plus Jakarta Sans, Arial Black, sans-serif"
+    font-size="72"
+    font-weight="800"
+    letter-spacing="-1.5"
+  >fortexi</text>
+  <circle cx="318" cy="78" r="9" fill="#00BBA8"/>
+  <text
+    x="48"
+    y="128"
+    fill="#64748B"
+    font-family="Inter, Helvetica, sans-serif"
+    font-size="18"
+    font-weight="500"
+    letter-spacing="18"
+  >BROWSER</text>
+</svg>

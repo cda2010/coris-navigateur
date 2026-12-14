@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <title>Fortexi Browser</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="launcher.css" />
+  </head>
+  <body>
+    <main>
+      <header class="hero">
+        <div class="brand-lockup" aria-label="Fortexi Browser">
+          <img class="mark" src="mark.svg" width="64" height="64" alt="" />
+          <div class="wordmark-plate">
+            <p class="wordmark">
+              <span class="name">fortexi</span><span class="dot" aria-hidden="true"></span>
+            </p>
+            <p class="product">Browser</p>
+          </div>
+        </div>
+        <p class="lead">Le coffre d’accès aux applications payment-2.</p>
+      </header>
+
+      <section class="group" aria-labelledby="group-canaux">
+        <div class="group-head">
+          <h2 id="group-canaux">Canaux</h2>
+          <p>Parcours métier</p>
+        </div>
+        <div id="apps-canaux" class="apps" aria-live="polite"></div>
+      </section>
+
+      <section class="group" aria-labelledby="group-pilotage">
+        <div class="group-head">
+          <h2 id="group-pilotage">Pilotage</h2>
+          <p>Administration</p>
+        </div>
+        <div id="apps-pilotage" class="apps" aria-live="polite"></div>
+      </section>
+
+      <footer class="foot">
+        <span class="seal"></span>
+        <p>Session liée · Device Binding · origines autorisées uniquement</p>
+      </footer>
+    </main>
+    <script src="launcher.js"></script>
+  </body>
+</html>
